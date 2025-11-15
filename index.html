@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angeline Samuel | Portfolio</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background: #fffaf0;
+            color: #333;
+            line-height: 1.6;
+        }
+        a {
+            color: #ff6b81;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px 0;
+        }
+        h1, h2, h3 {
+            margin-bottom: 15px;
+            color: #ff6b81;
+        }
+        h1 { font-size: 2.5em; }
+        h2 { font-size: 2em; margin-top: 40px; }
+        h3 { font-size: 1.2em; margin-top: 20px; }
+        .section { margin-bottom: 40px; }
+        
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+        .contact-info p { margin: 5px 0; }
+
+        /* Cards with cute aesthetics */
+        .card {
+            background-color: #fff0f5;
+            padding: 25px 20px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 15px rgba(255, 182, 193, 0.2);
+            position: relative;
+        }
+        .card::before {
+            content: "🔬🧪🌸";
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-size: 1.5em;
+        }
+        ul { margin-left: 20px; margin-top: 10px; }
+
+        /* Grid for Projects/Certificates */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            color: #666;
+            border-top: 1px solid #ddd;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            h2 { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Angeline Samuel</h1>
+    <div class="contact-info">
+        <p>📍 Singrauli, Madhya Pradesh 486890</p>
+        <p>📞 +91 7805980705 | ✉️ angelinesamuel06@gmail.com</p>
+        <p>🔗 <a href="https://www.linkedin.com/in/angeline-samuel-/" target="_blank">LinkedIn</a> | <a href="https://github.com/sxxx-ccc12/" target="_blank">GitHub</a></p>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- About Me -->
+    <div class="section card">
+        <h2>About Me 🌸</h2>
+        <p>Hi! I’m Angeline Samuel, a Biotech Innovator & Data Enthusiast. I enjoy combining biotechnology, clinical data handling, and web development to solve real-world problems, especially in healthcare and sustainable development.</p>
+    </div>
+
+    <!-- Internship -->
+    <div class="section card">
+        <h2>Internship Experience 🔬</h2>
+        <h3>Intern | ICMR-BMHRC (June 2025 - July 2025)</h3>
+        <ul>
+            <li>Assisted in hospital research and clinical workflows, handling lab samples and patient data.</li>
+            <li>Performed pipetting, sample preparation, and clinical data management accurately.</li>
+            <li>Observed pathology & microbiology lab workflows and maintained patient records.</li>
+            <li>Learned hospital-based research, biosafety procedures, and data confidentiality practices.</li>
+        </ul>
+    </div>
+
+    <!-- Projects -->
+    <div class="section card">
+        <h2>Projects 🧪</h2>
+        <div class="grid">
+            <div>
+                <h3>Smart Village Water Surveillance System | March 2024</h3>
+                <ul>
+                    <li>Built a smart water monitoring system using biosensors to track quality in real time.</li>
+                    <li>Developed a responsive web platform to visualize data and detect anomalies.</li>
+                    <li>Integrated sensor data with backend database for dynamic visualization.</li>
+                    <li>Applied biosensor and web development knowledge for an interactive system.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Blood Bank, Dhamtari | May 2024 - June 2024</h3>
+                <ul>
+                    <li>Supported blood bank awareness & donation drive in the community.</li>
+                    <li>Coordinated donation camps, ensuring safe collection and record-keeping.</li>
+                    <li>Educated the community about blood donation benefits and safety.</li>
+                    <li>Maintained donor records and blood inventory per medical standards.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certificates -->
+    <div class="section card">
+        <h2>Certificates 🌸</h2>
+        <ul>
+            <li>Statistics for Data Analysis Using Python — September 2025</li>
+            <li>Microfabrication and Biosensors: Advances in Diagnostics — IIT Jammu, January 2025</li>
+            <li>AI Chatbot Development — February 2025</li>
+            <li>Introduction to Python — May 2024</li>
+            <li>Introduction to Microsoft Excel — July 2024</li>
+            <li>Celesta 24 HR Hackathon — March 2024</li>
+        </ul>
+    </div>
+
+    <!-- Technical Skills -->
+    <div class="section card">
+        <h2>Technical Skills 🔬</h2>
+        <ul>
+            <li>Languages: Python, C++</li>
+            <li>Technologies/Frameworks: Microsoft Excel, Pandas, NumPy, Matplotlib, Seaborn</li>
+            <li>Skills: Clinical Data Handling, Pipetting & Sample Preparation, Gel Electrophoresis, Protein Quantification (Bradford Assay), Antioxidant Assays (DPPH, DNSA), Spectrophotometry, Lab Safety & Biosafety Protocols</li>
+        </ul>
+    </div>
+
+    <!-- Education -->
+    <div class="section card">
+        <h2>Education 🌸</h2>
+        <ul>
+            <li>B.Tech in Biotechnology — Lovely Professional University, Punjab | CGPA: 7.07 (2020 – 2024)</li>
+            <li>12th with Science — St. Joseph’s School, Shaktinagar | 80% (2022–2023)</li>
+            <li>10th with Science — St. Joseph’s School, Shaktinagar | CGPA: 7.8 (2020 – 2021)</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2025 Angeline Samuel | Designed with ❤️
+</footer>
+
+</body>
+</html>
